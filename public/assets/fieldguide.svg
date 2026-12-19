@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 72" width="80" height="72" role="img" aria-label="Hearing Fieldguide">
+ <path fill="#153E49" d="M3 11Q3 8 6 8C20 8 30 12 38 20V66C29 58 18 55 6 55Q3 55 3 52Z"/>
+ <path fill="#08766C" d="M42 20C51 11 63 8 74 8Q77 8 77 11V52Q77 55 74 55C61 55 51 58 42 66Z"/>
+ <g fill="none" stroke="#FFFEF9" stroke-width="4" stroke-linecap="round">
+  <path d="M11 30a10 10 0 0 1 20 0c0 7-6 8-7 13-1 6-9 6-10 0"/>
+  <path d="M18 36c-3-4-2-10 3-10 3 0 4 2 4 4"/>
+  <path d="M52 36Q58 30 67 29M52 46Q59 40 67 39"/>
+ </g>
+ <path d="M40 14Q32 7 23 5M40 14Q48 7 57 5" stroke="#C47729" stroke-width="4" stroke-linecap="round" fill="none"/>
+</svg>
