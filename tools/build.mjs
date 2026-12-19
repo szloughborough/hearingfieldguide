@@ -1,0 +1,2 @@
+import fs from 'node:fs/promises';import path from 'node:path';import {finalizeRelease} from './release-policy.mjs';
+const root=path.resolve(import.meta.dirname,'..');const policy=JSON.parse(await fs.readFile(new URL('./release.config.json',import.meta.url)));if(process.env.SITE_ORIGIN&&process.env.SITE_ORIGIN!==policy.production_origin)throw Error('Production origin mismatch');await fs.cp(root+'/public',root+'/dist',{recursive:true});console.log(JSON.stringify(await finalizeRelease(root+'/dist',policy,'production')));

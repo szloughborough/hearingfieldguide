@@ -1,0 +1,2 @@
+const form=document.querySelector('#filters');
+if(form){const panel=document.createElement('details');panel.className='filter-disclosure';const summary=document.createElement('summary');summary.textContent='Filter hearing aids';form.before(panel);panel.append(summary,form);const wide=matchMedia('(min-width:1024px)');const sync=()=>{panel.open=wide.matches;};sync();wide.addEventListener('change',sync);}
